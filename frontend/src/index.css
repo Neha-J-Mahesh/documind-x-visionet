@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-slate-900/60 border border-slate-700/50 backdrop-blur-sm rounded-2xl shadow-xl;
+  }
+  .kpi-card {
+    @apply glass-panel p-5 relative overflow-hidden;
+  }
+  .risk-card {
+    @apply glass-panel p-4 mb-3 transition-all hover:border-slate-500 cursor-default;
+  }
+  .risk-high { @apply border-l-4 border-red-500 bg-red-500/5; }
+  .risk-medium { @apply border-l-4 border-amber-500 bg-amber-500/5; }
+  .risk-low { @apply border-l-4 border-emerald-500 bg-emerald-500/5; }
+  .pill {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium border;
+  }
+  .segment {
+    @apply px-3 py-1.5 rounded-xl text-sm font-medium transition-all border border-transparent;
+  }
+}
